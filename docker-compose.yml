@@ -1,0 +1,8 @@
+
+services:
+  emergencyconnect:
+    build: .
+    container_name: emergencyconnect
+    ports:
+      - "3000:80"
+    restart: unless-stopped
